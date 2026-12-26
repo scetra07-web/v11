@@ -1,0 +1,40 @@
+Snow Visuals 1.8.0
+
+NEU IN 1.8.0
+  21 neue Visuals (standardmäßig aus), größeres Menü, Target HUD mit Skin-Kopf.
+
+NEU IN 1.8.0
+  Glatte runde Ecken. HUD Editor (Menü -> HUD -> "HUD Editor").
+  Player: Player Glow, Ghost Trail, Hide Armor. HUD: Hotkeys, Cooldowns.
+  Marmor-Himmel: Rechtsklick auf Sky Color -> Stil 4.
+
+BAUEN
+  Alles in dein GitHub-Repo hochladen -> Tab "Actions" -> "build" -> Artefakt "SnowVisuals" (die jar).
+
+TASTEN (in Minecraft unter Steuerung änderbar)
+  Rechte Shift  Menü
+  K             Lyrics Play/Pause
+  J             Lyrics von vorne
+
+SKY LYRICS MIT SPOTIFY (nur Windows, Spotify Desktop-App)
+  Einfach in Spotify Musik starten. Titel und Position werden automatisch gelesen,
+  kein Login nötig. Pause und Spulen werden übernommen.
+  Läuft es versetzt: "+0.5s" (Lyrics früher) / "-0.5s" (später), wird gespeichert.
+  Ausschalten: Menü -> "Sky Lyrics" -> "Spotify Sync".
+  Dabei werden Titel und Interpret des laufenden Songs an lrclib.net gesendet.
+  Nicht jeder Song hat dort synchrone Lyrics.
+
+OHNE SPOTIFY (z. B. YouTube)
+  Menü -> "Sky Lyrics" -> Songname eingeben -> Suchen -> Song anklicken,
+  dann Song starten und gleichzeitig J drücken.
+  Eigene .lrc-Dateien: config/snowvisuals/lyrics/
+  Die Suche geht über lrclib.net (bei der Handsuche wird dein Suchtext gesendet).
+  Eigene Farbe: Colors -> "Lyrics", dann Look "Eigene Farbe".
+
+Neue Visuals sind standardmäßig aus, du schaltest sie im Menü an.
+
+NEU IN 1.3.0
+  Rechtsklick auf ein Visual mit drei Punkten öffnet seine Einstellungen.
+  Neu (standardmäßig aus): Glass Body (Player, nur mit F5 sichtbar), Rain und
+  Rain Ripples (World), Sky Color (Sky).
+  FPS zu niedrig: Aurora -> Qualität oder Bänder senken.
