@@ -539,7 +539,7 @@ public class CarveVisuals implements ClientModInitializer {
     static void panel(GuiGraphicsExtractor g, int x, int y, int w, int h) {
         round(g, x - 2, y - 1, w + 4, h + 4, 0x28000000);
         round(g, x - 1, y, w + 2, h + 2, 0x38000000);
-        panel(g, x, y, w, h);
+        round(g, x, y, w, h, PANEL);
         g.fill(x + 7, y, x + w - 7, y + 1, Settings.wave(x / 60.0, 190));
     }
 
